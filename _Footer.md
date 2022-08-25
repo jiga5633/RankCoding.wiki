@@ -1,8 +1,9 @@
 First weeek !!
 8/21/2022 ----> 8/28/2-2022
+
 Question 
 
-1. Two Sum
+ 1. Two Sum
 https://leetcode.com/problems/two-sum/  
 
 HardCode_Question :
